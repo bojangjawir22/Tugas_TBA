@@ -1,1 +1,0 @@
-hasil = ( a + b ) ; total = ( hasil * 2 ) ; sisa = ( total - 10 ) ;
